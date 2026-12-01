@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where, Not Weather: Adult Mental Health Across U.S. States</title>
+<meta name="description" content="An interactive data story on adult depression and frequent mental distress across U.S. states, using CDC PLACES 2025 and NOAA 2023 weather.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="topnav" aria-label="Sections">
+  <a class="brand" href="#top">Where, Not Weather</a>
+  <a href="#story">Story</a>
+  <a href="#explore">Explore</a>
+  <a href="#about">About the data</a>
+  <a href="#takeaways">Takeaways</a>
+</nav>
+
+<header id="top" class="hero">
+  <p class="kicker">Climate &amp; Mental Health · CDC PLACES 2025 · NOAA 2023</p>
+  <h1>Where you live matters far more than the weather</h1>
+  <p class="lede">Depending on the state, between about <strong>1 in 6</strong> and <strong>1 in 3</strong> adults
+    have been told they have depression. We set out to ask whether climate explains that. It doesn't:
+    2023 temperatures show only a weak, inconsistent link. The differences between states are the story.</p>
+  <div class="tiles" id="hero-tiles" aria-label="Key numbers"></div>
+  <p class="note">All numbers are <strong>modeled estimates</strong> for adults (18+). Rates are crude
+    (not age-adjusted) and weighted by each tract's adult population. Kentucky and Pennsylvania have no data.</p>
+</header>
+
+<!-- ===================== STORY ===================== -->
+<section id="story" class="story" aria-label="Data story">
+  <div class="story-graphic" aria-hidden="false">
+    <figure class="chart-card">
+      <figcaption>
+        <h3 id="story-title">Adults ever diagnosed with depression, by state</h3>
+        <p id="story-sub" class="sub">% of adults, crude, 2023 survey data (PLACES 2025)</p>
+      </figcaption>
+      <div id="story-chart" class="chart"></div>
+      <div id="story-legend" class="legend"></div>
+      <p class="coverage" id="story-coverage"></p>
+    </figure>
+  </div>
+  <div class="story-steps">
+    <article class="step" data-step="map">
+      <span class="step-num">1</span>
+      <h2>Depression depends on the state</h2>
+      <p>In <strong>West Virginia</strong>, 30.8% of adults have ever been told by a health professional that they
+        have depression. In <strong>New Jersey</strong> it is 15.4%. That is roughly one adult in three versus one in six.</p>
+      <p>Darker tiles mean higher rates. Appalachia, the Northwest and northern New England are dark; New Jersey,
+        New York, Florida and Hawaii are light. Gray tiles have no data.</p>
+    </article>
+    <article class="step" data-step="rank">
+      <span class="step-num">2</span>
+      <h2>Lined up, the spread is wide</h2>
+      <p>Ranked from lowest to highest, states span <strong>15.3 percentage points</strong>. The U.S. rate is 21.9%.</p>
+      <p>Which state a neighborhood (census tract) is in accounts for about <strong>62%</strong> of the differences
+        between tracts. Part of that is age, because these rates are not age-adjusted, and part comes from
+        how CDC's model is built, since it includes state-level effects.</p>
+    </article>
+    <article class="step" data-step="count">
+      <span class="step-num">3</span>
+      <h2>Rates show risk; counts show people</h2>
+      <p>Now each dot's size is the number of adults with diagnosed depression. Across the states with data,
+        that is <strong>53.6 million adults</strong>, and <strong>41.1 million</strong> report frequent mental distress.</p>
+      <p>California's rate is below the U.S. rate, yet it has the most adults affected, about 6.3 million.
+        Funding decisions need both views.</p>
+    </article>
+    <article class="step" data-step="weather">
+      <span class="step-num">4</span>
+      <h2>We expected weather to explain this. It doesn't.</h2>
+      <p>Each dot is a state, placed by its average 2023 summer temperature. Hotter states lean slightly
+        lower, but the link is weak: <strong>r = −0.32</strong> (95% CI −0.56 to −0.03, 45 states).</p>
+      <p>With winter temperatures, or a different way of averaging, r ranges from <strong>+0.04 to −0.32</strong>,
+        and most of those intervals include zero. 2023 state-level temperatures show a weak, inconsistent
+        association with diagnosed depression. It says nothing about individuals.</p>
+    </article>
+    <article class="step" data-step="gap">
+      <span class="step-num">5</span>
+      <h2>Where distress runs ahead of diagnosis</h2>
+      <p>Depression and frequent distress usually rise together (<strong>r = 0.70</strong>). But in
+        <strong>five states</strong> (California, Georgia, Mississippi, Nevada and Texas), distress is above the
+        U.S. rate while diagnosed depression is below it.</p>
+      <p>That could point to people going undiagnosed, or to differences in access to care. This data cannot
+        tell which: it has no screening or access information, and the two measures cover different conditions
+        and time frames.</p>
+    </article>
+    <article class="step" data-step="end">
+      <span class="step-num">6</span>
+      <h2>The takeaway</h2>
+      <p>State differences in adult depression are large, they affect tens of millions of people, and short-term
+        weather does not explain them. That makes the state map a useful starting point for deciding where
+        screening and outreach should go, and a poor basis for claims about climate.</p>
+      <p><a class="button" href="#explore">Explore the data yourself ↓</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== EXPLORE ===================== -->
+<section id="explore" class="explore">
+  <div class="section-head">
+    <h2>Explore the data</h2>
+    <p>Test the story against your own choices. Pick a measure, sort the table, or click a state to compare it
+      with its neighbors, its region and the nation, then drill into its counties and tracts.</p>
+  </div>
+
+  <div class="controls" role="group" aria-label="Filters">
+    <div class="control">
+      <span class="control-label">Measure</span>
+      <div class="seg" id="ctl-measure">
+        <button data-v="dep" class="on">Depression (ever diagnosed)</button>
+        <button data-v="mh">Frequent mental distress</button>
+      </div>
+    </div>
+    <div class="control">
+      <span class="control-label">Rates</span>
+      <div class="seg" id="ctl-rate">
+        <button data-v="age">Age-adjusted</button>
+        <button data-v="crude">Crude</button>
+      </div>
+    </div>
+    <div class="control">
+      <label class="control-label" for="ctl-state">Your state</label>
+      <select id="ctl-state"><option value="">None selected</option></select>
+    </div>
+  </div>
+  <p class="banner" id="age-banner" hidden></p>
+
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" data-tab="states" aria-selected="true">States</button>
+    <button role="tab" data-tab="drill" aria-selected="false">Counties &amp; tracts</button>
+    <button role="tab" data-tab="gap" aria-selected="false">Distress vs diagnosis</button>
+    <button role="tab" data-tab="weather" aria-selected="false">2023 weather</button>
+    <button role="tab" data-tab="rural" aria-selected="false">Rural to urban</button>
+  </div>
+
+  <!-- States tab -->
+  <div class="tabpanel" id="tab-states" role="tabpanel">
+    <div class="grid-2">
+      <figure class="chart-card" id="card-map">
+        <figcaption>
+          <h3 class="dyn-title" data-base="by state">Depression by state</h3>
+          <p class="sub dyn-sub">% of adults · click a tile to select a state</p>
+        </figcaption>
+        <div id="map" class="chart"></div>
+        <div id="map-legend" class="legend"></div>
+        <div class="card-foot">
+          <p class="coverage dyn-coverage"></p>
+          <div class="dl" data-target="map" data-name="state_map"></div>
+        </div>
+      </figure>
+      <aside class="chart-card panel" id="panel" aria-live="polite">
+        <div id="panel-empty">
+          <h3>Select a state</h3>
+          <p class="sub">Click a tile on the map or a row in the table, or choose "Your state" above. You will see
+            the state's value next to its neighbors, its region and the U.S., its rank, and how much its
+            neighborhoods vary.</p>
+        </div>
+        <div id="panel-body" hidden></div>
+      </aside>
+    </div>
+
+    <figure class="chart-card">
+      <figcaption>
+        <h3>State table</h3>
+        <p class="sub">Click a column heading to sort. Click a row to select the state. Adults affected are rounded.</p>
+      </figcaption>
+      <div class="table-wrap"><table id="state-table" class="data-table"></table></div>
+      <div class="card-foot">
+        <p class="coverage dyn-coverage"></p>
+        <div class="dl" data-target="state-table" data-name="state_table" data-csv-only="1"></div>
+      </div>
+    </figure>
+  </div>
+
+  <!-- Drill-down tab -->
+  <div class="tabpanel" id="tab-drill" role="tabpanel" hidden>
+    <p class="hint" id="drill-hint">Choose a state with "Your state" above, or click one on the States tab.</p>
+    <div id="drill-body" hidden>
+      <figure class="chart-card">
+        <figcaption>
+          <h3 id="county-title">Counties</h3>
+          <p class="sub" id="county-sub">Each dot is a county. Line shows the range from its lowest to highest tract. Click a county to see its tracts.</p>
+        </figcaption>
+        <div id="county-chart" class="chart scroll-y"></div>
+        <div class="card-foot">
+          <p class="coverage dyn-coverage"></p>
+          <div class="dl" data-target="county-chart" data-name="counties"></div>
+        </div>
+      </figure>
+      <figure class="chart-card" id="tract-card" hidden>
+        <figcaption>
+          <h3 id="tract-title">Tracts</h3>
+          <p class="sub">Each vertical line is one census tract's 95% confidence interval; the dot is its estimate.
+            Tracts are sorted from lowest to highest. Tract values are crude only.</p>
+        </figcaption>
+        <div id="tract-chart" class="chart"></div>
+        <div class="card-foot">
+          <p class="coverage dyn-coverage"></p>
+          <div class="dl" data-target="tract-chart" data-name="tracts"></div>
+        </div>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Distress vs diagnosis tab -->
+  <div class="tabpanel" id="tab-gap" role="tabpanel" hidden>
+    <figure class="chart-card">
+      <figcaption>
+        <h3>Distress compared with diagnosed depression</h3>
+        <p class="sub" id="gap-sub">States where frequent distress is above the U.S. rate but diagnosed depression is below it. % difference from the U.S. rate.</p>
+      </figcaption>
+      <div id="gap-chart" class="chart"></div>
+      <div id="gap-legend" class="legend"></div>
+      <div id="gap-text" class="readout"></div>
+      <p class="caveat">What this can't tell you: there is no screening or access-to-care data here. Depression
+        here means <em>ever</em> diagnosed; distress means 14+ bad mental health days in the past month. A gap
+        between them is a reason to look closer, not evidence of missed diagnoses.</p>
+      <div class="card-foot">
+        <p class="coverage dyn-coverage"></p>
+        <div class="dl" data-target="gap-chart" data-name="distress_vs_diagnosis"></div>
+      </div>
+    </figure>
+  </div>
+
+  <!-- Weather tab -->
+  <div class="tabpanel" id="tab-weather" role="tabpanel" hidden>
+    <div class="controls inline">
+      <div class="control">
+        <span class="control-label">Season (2023)</span>
+        <div class="seg" id="ctl-season">
+          <button data-v="summer" class="on">Summer (Jun–Aug)</button>
+          <button data-v="winter">Winter (Jan–Feb)</button>
+        </div>
+      </div>
+    </div>
+    <div class="grid-2 wide-left">
+      <figure class="chart-card">
+        <figcaption>
+          <h3 id="wx-title">2023 summer temperature and diagnosed depression</h3>
+          <p class="sub">Each dot is a state. Temperatures are weighted by where adults live.</p>
+        </figcaption>
+        <div id="wx-chart" class="chart"></div>
+        <div class="card-foot">
+          <p class="coverage">Excluded: KY, PA (no PLACES data); CT (county codes don't match NOAA); AK, HI, DC (no NOAA coverage). Modeled estimates. Association only.</p>
+          <div class="dl" data-target="wx-chart" data-name="weather_scatter"></div>
+        </div>
+      </figure>
+      <aside class="chart-card">
+        <h3>How strong is the link?</h3>
+        <p class="sub">Each way we measured it, with its 95% confidence interval (n = 45 states). Hover a row for the leave-one-state-out range.</p>
+        <div id="wx-ci" class="chart"></div>
+        <p class="readout">2023 state-level temperatures show a <strong>weak, inconsistent association</strong>
+          with diagnosed depression (r +0.04 to −0.32; n = 45). Only one of the four intervals excludes zero,
+          and dropping a single state (often Louisiana or Florida) shifts r noticeably. This is one year of
+          weather, not climate, and says nothing about individuals.</p>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Rural tab -->
+  <div class="tabpanel" id="tab-rural" role="tabpanel" hidden>
+    <figure class="chart-card">
+      <figcaption>
+        <h3 id="ru-title">Depression by county size</h3>
+        <p class="sub">Each dot is a county, grouped by total population. The bar marks the median; the shaded band
+          is the middle half of counties.</p>
+      </figcaption>
+      <div id="ru-chart" class="chart"></div>
+      <div class="card-foot">
+        <p class="coverage dyn-coverage"></p>
+        <div class="dl" data-target="ru-chart" data-name="rural_urban"></div>
+      </div>
+    </figure>
+  </div>
+
+  <p class="future"><strong>Not yet in the data:</strong> access to care (HRSA shortage areas or County Health Rankings
+    provider ratios), NOAA 1991–2020 climate normals, and BRFSS direct state estimates. Our state numbers are
+    roll-ups of modeled tract estimates, not BRFSS direct estimates, so they can differ slightly from published state figures.</p>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="prose">
+  <h2>About the data</h2>
+
+  <h3>Where it comes from</h3>
+  <p><strong>CDC PLACES (2025 release)</strong> gives estimates of health measures for every U.S. census tract.
+    It is built from the Behavioral Risk Factor Surveillance System (BRFSS), a large national phone survey, using
+    a statistical model that combines survey answers with Census data on age, sex, race and ethnicity, education
+    and county poverty. We use two measures for adults 18 and older:</p>
+  <ul>
+    <li><strong>Depression</strong>: ever told by a doctor, nurse or other health professional that they have a
+      depressive disorder.</li>
+    <li><strong>Frequent mental distress</strong>: 14 or more days in the past 30 when their mental health was not good.</li>
+  </ul>
+  <p><strong>NOAA nClimGrid daily county data (via EpiNOAA)</strong> gives the average daily temperature for every
+    county in the contiguous U.S. We used all of 2023, and averaged winter (January–February) and summer
+    (June–August).</p>
+
+  <h3>Why it matters</h3>
+  <p>Depression is one of the most common and costly health conditions in the U.S. Federal and state programs have
+    to decide where to put screening and outreach money, and they need numbers they can compare across states and
+    defend. Climate has been proposed as one factor in mood, so we checked whether it helps explain the state pattern.</p>
+
+  <h3>How we combined and cleaned it</h3>
+  <ol>
+    <li>Read all location codes (FIPS) as text and padded them, so states 01–09 don't lose their leading zero and fail to join.</li>
+    <li>Removed thousands separators from the adult population column. Without this, 82,017 tracts would have
+      turned blank.</li>
+    <li>Dropped 4,707 tracts with no depression or distress values. All of them are in Kentucky and Pennsylvania.
+      That left <strong>78,815 tracts in 2,956 counties</strong>.</li>
+    <li>Converted NOAA temperatures from °C to °F, dropped rows with unreadable dates, and required at least 25
+      valid days for a monthly average.</li>
+    <li>Joined tracts to their county's 2023 weather: <strong>77,129 tracts in 2,910 counties</strong> matched. The 243 that did
+      not are listed below, each with a reason.</li>
+    <li>Built every state number the same way: each tract's rate weighted by its number of adults. Temperatures were
+      weighted the same way, so a state's temperature reflects where its adults actually live.</li>
+  </ol>
+  <details>
+    <summary>Full cleaning log</summary>
+    <div class="table-wrap"><table id="log-table" class="data-table small"></table></div>
+  </details>
+  <details>
+    <summary>Counties that did not join (243)</summary>
+    <div class="table-wrap"><table id="unmatched-table" class="data-table small"></table></div>
+  </details>
+
+  <h3>The most important limitations</h3>
+  <ul>
+    <li><strong>These are modeled estimates, not counts.</strong> The PLACES model includes state- and county-level
+      effects, so some of any between-state pattern comes from how the model is built.</li>
+    <li><strong>Crude, not age-adjusted.</strong> States with older populations will look somewhat higher. The tract
+      file only has crude rates; the age-adjusted view switches on when the PLACES county file is added.</li>
+    <li><strong>Missing places.</strong> Kentucky and Pennsylvania have no PLACES depression or distress values.
+      Connecticut has data but its 2022 planning regions do not match NOAA's old counties, so it has no weather.
+      Alaska, Hawaii and DC are outside NOAA's grid.</li>
+    <li><strong>One year of weather is not climate.</strong> Without the 1991–2020 normals we cannot say whether 2023 was unusual.</li>
+    <li><strong>Ecological data.</strong> A pattern across states or counties says nothing about any individual.</li>
+    <li><strong>No trends.</strong> PLACES methods change between releases, so comparing this release with earlier
+      ones is not a valid trend.</li>
+  </ul>
+</section>
+
+<!-- ===================== TAKEAWAYS ===================== -->
+<section id="takeaways" class="prose">
+  <h2>Analysis and takeaways</h2>
+  <h3>What to notice in each view</h3>
+  <dl class="notice">
+    <dt>State map and table</dt>
+    <dd>The darkest tiles are in Appalachia and the upper South (WV, TN, OH, IN), the Northwest and Mountain West
+      (OR, UT, WA, MT) and northern New England (ME, VT). The lightest are New Jersey, Hawaii, Florida and New York. Sort by "Adults affected" and the order changes completely: big
+      states rise to the top regardless of their rate.</dd>
+    <dt>State panel</dt>
+    <dd>Compare a state with its neighbors before the nation. West Virginia is above every neighbor. The tract
+      spread shows how different neighborhoods are within one state; it is not a margin of error.</dd>
+    <dt>Counties and tracts</dt>
+    <dd>Within a typical state, the highest and lowest counties are about 6 points apart. Tract confidence intervals
+      are about 6 points wide on average (most between 5 and 7), so small differences between neighboring tracts
+      are not meaningful.</dd>
+    <dt>Distress vs diagnosis</dt>
+    <dd>Nevada stands out: distress about 13% above the U.S. rate while depression is about 4% below.</dd>
+    <dt>2023 weather</dt>
+    <dd>Switch between summer and winter and watch the cloud of dots barely change shape. Louisiana and Florida pull
+      the relationship around on their own.</dd>
+    <dt>Rural to urban</dt>
+    <dd>Depression is highest in mid-sized counties (50,000–250,000 people; median 24.1%) and lowest in the
+      largest (over 1 million; 19.6%). It is an arch, not a straight line.</dd>
+  </dl>
+
+  <h3>Conclusions</h3>
+  <ol>
+    <li><strong>States differ a lot.</strong> Diagnosed depression ranges from 15.4% (NJ) to 30.8% (WV) of adults.</li>
+    <li><strong>The burden is large.</strong> 53.6 million adults have been diagnosed, and 41.1 million report frequent distress.</li>
+    <li><strong>2023 weather is not the explanation.</strong> The association is weak, inconsistent across methods
+      and sensitive to single states.</li>
+    <li><strong>Five states deserve a closer look.</strong> In CA, GA, MS, NV and TX, distress is above the U.S. rate while
+      diagnosis is below it.</li>
+  </ol>
+
+  <h3>What the data cannot tell us</h3>
+  <ul>
+    <li>Why states differ. Age, income, access to care, and the model's own structure all play a part, and we can't separate them here.</li>
+    <li>Whether the five "distress ahead of diagnosis" states have missed diagnoses.</li>
+    <li>Whether climate over decades, rather than one year of weather, matters.</li>
+    <li>Anything about individual people, or about Kentucky and Pennsylvania.</li>
+  </ul>
+</section>
+
+<footer class="site-foot">
+  <p>Gianfranco Vivanco, Arnav Tiwari, Samuel Xiang · Information Visualization, Group 10 · December 2026</p>
+  <p>Data: CDC PLACES 2025 (census tract, GIS-friendly format); NOAA nClimGrid-Daily via EpiNOAA, 2023. Charts built with D3.js v7.</p>
+</footer>
+
+<div id="tooltip" class="tooltip" role="status" hidden></div>
+<script src="lib/d3.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/story.js"></script>
+<script src="js/explore.js"></script>
+</body>
+</html>
