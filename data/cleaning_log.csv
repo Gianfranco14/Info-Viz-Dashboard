@@ -1,0 +1,16 @@
+step,issue,rows_affected,action,alternative_rejected
+1,NOAA FIPS stored without leading zeros / not 5 characters,0,Read as text and zero-padded to 5 digits,Reading as integers (silently breaks the join for states 01-09)
+2,NOAA rows with missing/unparseable date,21749,Dropped,Filling in a date (can't tell which day it is)
+3,NOAA placeholder values (<= -999),0,Set to missing,Keeping them (one -999 drags a monthly mean down by ~30 °F)
+4,NOAA rows with missing tavg (after placeholders),0,Dropped,Rebuilding tavg as (tmax+tmin)/2 — not done because nClimGrid already defines tavg that way and missing tavg usually means both are missing
+5,Duplicate NOAA county-date rows,0,Kept the first copy,"Averaging the copies (they are identical, so it makes no difference)"
+6,NOAA temperatures in °C,1134055,Converted to °F (x 9/5 + 32),Leaving °C (our questions use °F)
+7,County-months with < 25 valid days,0,Monthly values set to missing,Averaging whatever days exist (biased monthly mean)
+8,Winter spans two calendar years,3107,Seasonal means use Jan–Feb 2023; Dec 2023 kept for monthly charts only,Using Dec 2023 + Jan-Feb 2023 (mixes two different winters)
+9,PLACES FIPS not 5 / 11 characters,0,"Zero-padded (county 5, tract 11)",Reading as integers
+10,Duplicate tracts,0,Kept the first copy,Averaging duplicates
+11,PLACES TotalPop18plus written with thousands commas,82017,Removed commas before converting to numbers,Converting directly (turns every value with a comma into a blank)
+12,PLACES tracts missing DEPRESSION or MHLTH,4707,Dropped from analysis tables,Imputing (would be an estimate of an estimate)
+13,Tracts in AK / HI / DC (no NOAA weather),808,Kept in tract table; excluded from climate joins,Dropping them everywhere (end users still want their tract)
+14,Connecticut tracts on 2022 planning-region codes (091xx),876,Flagged; they join only if NOAA uses the same codes (see join report),Matching by name (old counties and new planning regions are different shapes)
+15,Counties that don't match between PLACES and NOAA,243,Listed in outputs/unmatched_counties.csv; excluded from climate views,Silent inner join (hides the dropped places)

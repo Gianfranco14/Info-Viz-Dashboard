@@ -1,0 +1,244 @@
+CountyFIPS,StateAbbr,CountyName,n_tracts,side,state,reason
+02013,AK,Aleutians East,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02016,AK,Aleutians West,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02020,AK,Anchorage,60.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02050,AK,Bethel,3.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02060,AK,Bristol Bay,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02063,AK,Chugach,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02066,AK,Copper River,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02068,AK,Denali,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02070,AK,Dillingham,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02090,AK,Fairbanks North Star,22.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02100,AK,Haines,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02105,AK,Hoonah-Angoon,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02110,AK,Juneau,6.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02122,AK,Kenai Peninsula,14.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02130,AK,Ketchikan Gateway,5.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02150,AK,Kodiak Island,5.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02158,AK,Kusilvak,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02164,AK,Lake and Peninsula,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02170,AK,Matanuska-Susitna,24.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02180,AK,Nome,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02185,AK,North Slope,3.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02188,AK,Northwest Arctic,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02195,AK,Petersburg,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02198,AK,Prince of Wales-Hyder,4.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02220,AK,Sitka,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02230,AK,Skagway,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02240,AK,Southeast Fairbanks,2.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02275,AK,Wrangell,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02282,AK,Yakutat,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+02290,AK,Yukon-Koyukuk,4.0,PLACES only,,AK/HI/DC: no NOAA coverage
+09110,CT,Capitol,246.0,PLACES only,,Connecticut county/planning-region change
+09120,CT,Greater Bridgeport,78.0,PLACES only,,Connecticut county/planning-region change
+09130,CT,Lower Connecticut River Valley,44.0,PLACES only,,Connecticut county/planning-region change
+09140,CT,Naugatuck Valley,98.0,PLACES only,,Connecticut county/planning-region change
+09150,CT,Northeastern Connecticut,26.0,PLACES only,,Connecticut county/planning-region change
+09160,CT,Northwest Hills,37.0,PLACES only,,Connecticut county/planning-region change
+09170,CT,South Central Connecticut,135.0,PLACES only,,Connecticut county/planning-region change
+09180,CT,Southeastern Connecticut,67.0,PLACES only,,Connecticut county/planning-region change
+09190,CT,Western Connecticut,145.0,PLACES only,,Connecticut county/planning-region change
+11001,DC,District of Columbia,206.0,PLACES only,,AK/HI/DC: no NOAA coverage
+15001,HI,Hawaii,43.0,PLACES only,,AK/HI/DC: no NOAA coverage
+15003,HI,Honolulu,320.0,PLACES only,,AK/HI/DC: no NOAA coverage
+15005,HI,Kalawao,1.0,PLACES only,,AK/HI/DC: no NOAA coverage
+15007,HI,Kauai,18.0,PLACES only,,AK/HI/DC: no NOAA coverage
+15009,HI,Maui,44.0,PLACES only,,AK/HI/DC: no NOAA coverage
+51678,VA,Lexington,2.0,PLACES only,,"No separate NOAA entry (e.g., independent city)"
+09001,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09003,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09005,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09007,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09009,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09011,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09013,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+09015,,,,NOAA only,Connecticut,Connecticut county/planning-region change
+21001,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21003,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21005,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21007,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21009,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21011,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21013,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21015,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21017,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21019,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21021,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21023,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21025,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21027,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21029,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21031,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21033,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21035,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21037,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21039,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21041,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21043,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21045,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21047,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21049,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21051,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21053,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21055,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21057,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21059,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21061,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21063,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21065,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21067,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21069,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21071,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21073,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21075,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21077,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21079,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21081,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21083,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21085,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21087,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21089,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21091,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21093,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21095,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21097,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21099,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21101,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21103,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21105,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21107,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21109,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21111,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21113,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21115,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21117,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21119,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21121,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21123,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21125,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21127,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21129,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21131,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21133,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21135,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21137,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21139,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21141,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21143,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21145,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21147,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21149,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21151,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21153,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21155,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21157,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21159,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21161,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21163,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21165,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21167,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21169,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21171,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21173,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21175,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21177,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21179,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21181,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21183,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21185,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21187,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21189,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21191,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21193,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21195,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21197,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21199,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21201,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21203,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21205,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21207,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21209,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21211,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21213,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21215,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21217,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21219,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21221,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21223,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21225,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21227,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21229,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21231,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21233,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21235,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21237,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+21239,,,,NOAA only,Kentucky,PLACES has no depression/distress values for this state
+24511,,,,NOAA only,Maryland,AK/HI/DC: no NOAA coverage
+42001,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42003,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42005,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42007,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42009,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42011,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42013,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42015,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42017,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42019,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42021,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42023,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42025,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42027,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42029,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42031,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42033,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42035,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42037,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42039,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42041,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42043,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42045,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42047,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42049,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42051,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42053,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42055,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42057,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42059,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42061,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42063,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42065,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42067,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42069,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42071,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42073,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42075,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42077,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42079,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42081,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42083,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42085,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42087,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42089,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42091,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42093,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42095,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42097,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42099,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42101,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42103,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42105,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42107,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42109,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42111,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42113,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42115,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42117,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42119,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42121,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42123,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42125,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42127,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42129,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42131,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+42133,,,,NOAA only,Pennsylvania,PLACES has no depression/distress values for this state
+48301,,,,NOAA only,Texas,County not in PLACES file

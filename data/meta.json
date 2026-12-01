@@ -1,0 +1,183 @@
+{
+ "US": {
+  "dep": 21.9153,
+  "mh": 16.8032,
+  "adults": 244502933.0
+ },
+ "regions": {
+  "Midwest": {
+   "dep": 23.6228,
+   "mh": 16.8652
+  },
+  "Northeast": {
+   "dep": 19.313,
+   "mh": 15.7503
+  },
+  "South": {
+   "dep": 21.8563,
+   "mh": 17.1657
+  },
+  "West": {
+   "dep": 22.0252,
+   "mh": 16.8011
+  }
+ },
+ "eta2_state": 0.6213,
+ "r_dep_mh_states": 0.6976,
+ "has_age_adjusted": false,
+ "n_tracts_raw": 83522,
+ "n_tracts": 78815,
+ "n_counties": 2956,
+ "n_counties_weather": 2910,
+ "n_tracts_weather": 77129,
+ "correlations": [
+  {
+   "version": "Winter, median county (Round 1)",
+   "measure": "crude",
+   "n": 45,
+   "r": 0.04,
+   "lo": -0.26,
+   "hi": 0.33,
+   "p": 0.791,
+   "rho": 0.04,
+   "loo": "-0.01 to 0.13",
+   "influential": "FL (r=0.13 without), LA (r=-0.01 without), ND (r=-0.01 without)"
+  },
+  {
+   "version": "Summer, median county (Round 1)",
+   "measure": "crude",
+   "n": 45,
+   "r": -0.17,
+   "lo": -0.44,
+   "hi": 0.13,
+   "p": 0.265,
+   "rho": -0.21,
+   "loo": "-0.25 to -0.12",
+   "influential": "LA (r=-0.25 without), FL (r=-0.12 without), MS (r=-0.13 without)"
+  },
+  {
+   "version": "Winter, population-weighted (Round 2)",
+   "measure": "crude",
+   "n": 45,
+   "r": -0.17,
+   "lo": -0.45,
+   "hi": 0.13,
+   "p": 0.251,
+   "rho": -0.18,
+   "loo": "-0.23 to -0.08",
+   "influential": "FL (r=-0.08 without), LA (r=-0.23 without), TN (r=-0.21 without)"
+  },
+  {
+   "version": "Summer, population-weighted (Round 2)",
+   "measure": "crude",
+   "n": 45,
+   "r": -0.32,
+   "lo": -0.56,
+   "hi": -0.03,
+   "p": 0.031,
+   "rho": -0.37,
+   "loo": "-0.40 to -0.27",
+   "influential": "LA (r=-0.40 without), FL (r=-0.27 without), AZ (r=-0.29 without)"
+  }
+ ],
+ "rural_urban": [
+  {
+   "bin": "Under 10k",
+   "n": 708,
+   "dep": {
+    "med": 21.4697,
+    "q1": 19.9094,
+    "q3": 23.8105,
+    "p10": 17.9395,
+    "p90": 25.5828
+   },
+   "mh": {
+    "med": 16.5058,
+    "q1": 14.9086,
+    "q3": 17.8781,
+    "p10": 13.6,
+    "p90": 19.5033
+   }
+  },
+  {
+   "bin": "10k\u201350k",
+   "n": 1319,
+   "dep": {
+    "med": 23.5716,
+    "q1": 21.4105,
+    "q3": 25.7679,
+    "p10": 20.0355,
+    "p90": 27.6061
+   },
+   "mh": {
+    "med": 17.8021,
+    "q1": 16.5029,
+    "q3": 18.932,
+    "p10": 15.435,
+    "p90": 20.1962
+   }
+  },
+  {
+   "bin": "50k\u2013250k",
+   "n": 668,
+   "dep": {
+    "med": 24.0826,
+    "q1": 21.8633,
+    "q3": 25.9495,
+    "p10": 20.2098,
+    "p90": 27.7282
+   },
+   "mh": {
+    "med": 17.5803,
+    "q1": 16.4578,
+    "q3": 18.684,
+    "p10": 15.3015,
+    "p90": 19.7772
+   }
+  },
+  {
+   "bin": "250k\u20131M",
+   "n": 214,
+   "dep": {
+    "med": 22.0634,
+    "q1": 19.599,
+    "q3": 25.0289,
+    "p10": 17.5289,
+    "p90": 26.9291
+   },
+   "mh": {
+    "med": 16.7072,
+    "q1": 15.6363,
+    "q3": 17.9642,
+    "p10": 14.5683,
+    "p90": 18.8678
+   }
+  },
+  {
+   "bin": "Over 1M",
+   "n": 47,
+   "dep": {
+    "med": 19.6109,
+    "q1": 17.1833,
+    "q3": 22.8996,
+    "p10": 15.7434,
+    "p90": 24.2738
+   },
+   "mh": {
+    "med": 16.0052,
+    "q1": 15.0657,
+    "q3": 16.8642,
+    "p10": 14.2642,
+    "p90": 17.9839
+   }
+  }
+ ],
+ "excluded": {
+  "KY": "No PLACES data",
+  "PA": "No PLACES data",
+  "CT": "No weather match (2022 planning regions)",
+  "AK": "No NOAA coverage",
+  "HI": "No NOAA coverage",
+  "DC": "No NOAA coverage"
+ }
+}
