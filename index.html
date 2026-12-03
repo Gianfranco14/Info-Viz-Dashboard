@@ -19,14 +19,14 @@
 </nav>
 
 <header id="top" class="hero">
-  <p class="kicker">Climate &amp; Mental Health · CDC PLACES 2025 · NOAA 2023</p>
+  <p class="kicker">Climate &amp; Mental Health · CDC PLACES · NOAA</p>
   <h1>Where you live matters far more than the weather</h1>
   <p class="lede">Depending on the state, between about <strong>1 in 6</strong> and <strong>1 in 3</strong> adults
     have been told they have depression. We set out to ask whether climate explains that. It doesn't:
     2023 temperatures show only a weak, inconsistent link. The differences between states are the story.</p>
   <div class="tiles" id="hero-tiles" aria-label="Key numbers"></div>
-  <p class="note">All numbers are <strong>modeled estimates</strong> for adults (18+). Rates are crude
-    (not age-adjusted) and weighted by each tract's adult population. Kentucky and Pennsylvania have no data.</p>
+  <p class="note">All numbers are <strong>modeled estimates</strong> for adults (18+). Story charts use crude rates;
+    the Explore section has an age-adjusted option. State values are weighted by adult population. Kentucky and Pennsylvania have no data.</p>
 </header>
 
 <!-- ===================== STORY ===================== -->
@@ -252,7 +252,7 @@
         <p class="sub">Each way we measured it, with its 95% confidence interval (n = 45 states). Hover a row for the leave-one-state-out range.</p>
         <div id="wx-ci" class="chart"></div>
         <p class="readout">2023 state-level temperatures show a <strong>weak, inconsistent association</strong>
-          with diagnosed depression (r +0.04 to −0.32; n = 45). Only one of the four intervals excludes zero,
+          with diagnosed depression (r from about 0 to −0.3; n = 45). Only one of the four intervals excludes zero,
           and dropping a single state (often Louisiana or Florida) shifts r noticeably. This is one year of
           weather, not climate, and says nothing about individuals.</p>
       </aside>
@@ -330,8 +330,9 @@
   <ul>
     <li><strong>These are modeled estimates, not counts.</strong> The PLACES model includes state- and county-level
       effects, so some of any between-state pattern comes from how the model is built.</li>
-    <li><strong>Crude, not age-adjusted.</strong> States with older populations will look somewhat higher. The tract
-      file only has crude rates; the age-adjusted view switches on when the PLACES county file is added.</li>
+    <li><strong>Crude vs. age-adjusted.</strong> The story uses crude rates, so states with older populations look
+      somewhat higher. The Explore section has an "Age-adjusted" toggle, using rates from the PLACES 2025 county file. Tract
+      values are crude only, and a state's age-adjusted rate is the adult-weighted average of its counties' rates.</li>
     <li><strong>Missing places.</strong> Kentucky and Pennsylvania have no PLACES depression or distress values.
       Connecticut has data but its 2022 planning regions do not match NOAA's old counties, so it has no weather.
       Alaska, Hawaii and DC are outside NOAA's grid.</li>

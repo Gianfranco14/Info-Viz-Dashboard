@@ -448,7 +448,7 @@
     };
 
     // CI forest plot
-    const cr = D.meta.correlations;
+    const cr = D.meta.correlations.filter(c => c.measure === (S.rate === 'age' ? 'age' : 'crude'));
     const CW = App.width('#wx-ci', 360), rowH = 40, CM = { t: 10, r: 16, b: 40, l: 16 };
     const CH = CM.t + cr.length * rowH + CM.b;
     const csvg = App.svg('#wx-ci', CW, CH).attr('aria-label', 'Correlation estimates with 95% confidence intervals');
@@ -540,7 +540,7 @@
   }
 
   App.ready.then(data => {
-    D = data; hasAge = !!D.meta.has_age_adjusted; S.rate = hasAge ? 'age' : 'crude';
+    D = data; hasAge = !!D.meta.has_age_adjusted; S.rate = 'crude';
     // fixed color domain per measure across both rate types, so switching keeps the legend honest
     const domainFor = m => {
       const v = D.states.flatMap(s => [s[m], s[m + '_age']]).filter(x => x != null);

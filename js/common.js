@@ -168,9 +168,9 @@ App.fileSuffix = () => '';
 /* ---------------- load ---------------- */
 App.load = async () => {
   const [states, meta, counties] = await Promise.all([
-    d3.json('data/states.json'),
-    d3.json('data/meta.json'),
-    d3.csv('data/counties.csv', d3.autoType)
+    d3.json('data/states.json?v=age1'),
+    d3.json('data/meta.json?v=age1'),
+    d3.csv('data/counties.csv?v=age1', d3.autoType)
   ]);
   counties.forEach(c => { c.fips = String(c.fips).padStart(5, '0'); });
   App.data = { states, meta, counties, byAbbr: new Map(states.map(s => [s.abbr, s])) };
